@@ -462739,7 +462739,7 @@
     "name": "Oracle Navy Issue Frost Thorn SKIN",
     "groupID": 1950,
     "volume": 0.01,
-    "published": true,
+    "published": false,
     "portionSize": 1,
     "metaGroupID": 1
   },
@@ -462748,7 +462748,7 @@
     "name": "Coercer Navy Issue Frost Thorn SKIN",
     "groupID": 1950,
     "volume": 0.01,
-    "published": true,
+    "published": false,
     "portionSize": 1,
     "metaGroupID": 1
   },
@@ -462757,7 +462757,7 @@
     "name": "Naga Navy Issue Frost Thorn SKIN",
     "groupID": 1950,
     "volume": 0.01,
-    "published": true,
+    "published": false,
     "portionSize": 1,
     "metaGroupID": 1
   },
@@ -462766,7 +462766,7 @@
     "name": "Cormorant Navy Issue Frost Thorn SKIN",
     "groupID": 1950,
     "volume": 0.01,
-    "published": true,
+    "published": false,
     "portionSize": 1,
     "metaGroupID": 1
   },
@@ -462775,7 +462775,7 @@
     "name": "Talos Navy Issue Frost Thorn SKIN",
     "groupID": 1950,
     "volume": 0.01,
-    "published": true,
+    "published": false,
     "portionSize": 1,
     "metaGroupID": 1
   },
@@ -462784,7 +462784,7 @@
     "name": "Catalyst Navy Issue Frost Thorn SKIN",
     "groupID": 1950,
     "volume": 0.01,
-    "published": true,
+    "published": false,
     "portionSize": 1,
     "metaGroupID": 1
   },
@@ -462793,7 +462793,7 @@
     "name": "Tornado Fleet Issue Frost Thorn SKIN",
     "groupID": 1950,
     "volume": 0.01,
-    "published": true,
+    "published": false,
     "portionSize": 1,
     "metaGroupID": 1
   },
@@ -462802,7 +462802,7 @@
     "name": "Thrasher Fleet Issue Frost Thorn SKIN",
     "groupID": 1950,
     "volume": 0.01,
-    "published": true,
+    "published": false,
     "portionSize": 1,
     "metaGroupID": 1
   },

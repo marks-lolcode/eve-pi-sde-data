@@ -235677,27 +235677,27 @@
   {
     "typeID": 96130,
     "materialTypeID": 30019,
-    "quantity": 90
+    "quantity": 60
   },
   {
     "typeID": 96130,
     "materialTypeID": 30021,
-    "quantity": 150
+    "quantity": 100
   },
   {
     "typeID": 96130,
     "materialTypeID": 30024,
-    "quantity": 90
+    "quantity": 60
   },
   {
     "typeID": 96130,
     "materialTypeID": 30252,
-    "quantity": 30
+    "quantity": 20
   },
   {
     "typeID": 96130,
     "materialTypeID": 30254,
-    "quantity": 150
+    "quantity": 100
   },
   {
     "typeID": 96130,
@@ -235747,27 +235747,27 @@
   {
     "typeID": 96131,
     "materialTypeID": 30019,
-    "quantity": 450
+    "quantity": 300
   },
   {
     "typeID": 96131,
     "materialTypeID": 30021,
-    "quantity": 750
+    "quantity": 500
   },
   {
     "typeID": 96131,
     "materialTypeID": 30024,
-    "quantity": 450
+    "quantity": 300
   },
   {
     "typeID": 96131,
     "materialTypeID": 30252,
-    "quantity": 150
+    "quantity": 100
   },
   {
     "typeID": 96131,
     "materialTypeID": 30254,
-    "quantity": 750
+    "quantity": 500
   },
   {
     "typeID": 96131,
@@ -235817,27 +235817,27 @@
   {
     "typeID": 96132,
     "materialTypeID": 30019,
-    "quantity": 2250
+    "quantity": 1500
   },
   {
     "typeID": 96132,
     "materialTypeID": 30021,
-    "quantity": 3750
+    "quantity": 2500
   },
   {
     "typeID": 96132,
     "materialTypeID": 30024,
-    "quantity": 2250
+    "quantity": 1500
   },
   {
     "typeID": 96132,
     "materialTypeID": 30252,
-    "quantity": 750
+    "quantity": 500
   },
   {
     "typeID": 96132,
     "materialTypeID": 30254,
-    "quantity": 3750
+    "quantity": 2500
   },
   {
     "typeID": 96132,
@@ -235872,12 +235872,12 @@
   {
     "typeID": 96136,
     "materialTypeID": 25601,
-    "quantity": 6
+    "quantity": 5
   },
   {
     "typeID": 96136,
     "materialTypeID": 25602,
-    "quantity": 5
+    "quantity": 6
   },
   {
     "typeID": 96136,
@@ -235887,27 +235887,27 @@
   {
     "typeID": 96136,
     "materialTypeID": 30019,
-    "quantity": 90
+    "quantity": 60
   },
   {
     "typeID": 96136,
     "materialTypeID": 30021,
-    "quantity": 150
+    "quantity": 100
   },
   {
     "typeID": 96136,
     "materialTypeID": 30024,
-    "quantity": 90
+    "quantity": 60
   },
   {
     "typeID": 96136,
     "materialTypeID": 30252,
-    "quantity": 30
+    "quantity": 20
   },
   {
     "typeID": 96136,
     "materialTypeID": 30254,
-    "quantity": 150
+    "quantity": 100
   },
   {
     "typeID": 96136,
@@ -235942,12 +235942,12 @@
   {
     "typeID": 96137,
     "materialTypeID": 25601,
-    "quantity": 30
+    "quantity": 25
   },
   {
     "typeID": 96137,
     "materialTypeID": 25602,
-    "quantity": 25
+    "quantity": 30
   },
   {
     "typeID": 96137,
@@ -235957,27 +235957,27 @@
   {
     "typeID": 96137,
     "materialTypeID": 30019,
-    "quantity": 450
+    "quantity": 300
   },
   {
     "typeID": 96137,
     "materialTypeID": 30021,
-    "quantity": 750
+    "quantity": 500
   },
   {
     "typeID": 96137,
     "materialTypeID": 30024,
-    "quantity": 450
+    "quantity": 300
   },
   {
     "typeID": 96137,
     "materialTypeID": 30252,
-    "quantity": 150
+    "quantity": 100
   },
   {
     "typeID": 96137,
     "materialTypeID": 30254,
-    "quantity": 750
+    "quantity": 500
   },
   {
     "typeID": 96137,
@@ -236012,12 +236012,12 @@
   {
     "typeID": 96138,
     "materialTypeID": 25601,
-    "quantity": 150
+    "quantity": 125
   },
   {
     "typeID": 96138,
     "materialTypeID": 25602,
-    "quantity": 125
+    "quantity": 150
   },
   {
     "typeID": 96138,
@@ -236027,27 +236027,27 @@
   {
     "typeID": 96138,
     "materialTypeID": 30019,
-    "quantity": 2250
+    "quantity": 1500
   },
   {
     "typeID": 96138,
     "materialTypeID": 30021,
-    "quantity": 3750
+    "quantity": 2500
   },
   {
     "typeID": 96138,
     "materialTypeID": 30024,
-    "quantity": 2250
+    "quantity": 1500
   },
   {
     "typeID": 96138,
     "materialTypeID": 30252,
-    "quantity": 750
+    "quantity": 500
   },
   {
     "typeID": 96138,
     "materialTypeID": 30254,
-    "quantity": 3750
+    "quantity": 2500
   },
   {
     "typeID": 96138,
@@ -236077,12 +236077,12 @@
   {
     "typeID": 96139,
     "materialTypeID": 25600,
-    "quantity": 5
+    "quantity": 6
   },
   {
     "typeID": 96139,
     "materialTypeID": 25601,
-    "quantity": 6
+    "quantity": 5
   },
   {
     "typeID": 96139,
@@ -236097,27 +236097,27 @@
   {
     "typeID": 96139,
     "materialTypeID": 30019,
-    "quantity": 90
+    "quantity": 60
   },
   {
     "typeID": 96139,
     "materialTypeID": 30021,
-    "quantity": 150
+    "quantity": 100
   },
   {
     "typeID": 96139,
     "materialTypeID": 30024,
-    "quantity": 90
+    "quantity": 60
   },
   {
     "typeID": 96139,
     "materialTypeID": 30252,
-    "quantity": 30
+    "quantity": 20
   },
   {
     "typeID": 96139,
     "materialTypeID": 30254,
-    "quantity": 150
+    "quantity": 100
   },
   {
     "typeID": 96139,
@@ -236147,12 +236147,12 @@
   {
     "typeID": 96144,
     "materialTypeID": 25600,
-    "quantity": 25
+    "quantity": 30
   },
   {
     "typeID": 96144,
     "materialTypeID": 25601,
-    "quantity": 30
+    "quantity": 25
   },
   {
     "typeID": 96144,
@@ -236167,27 +236167,27 @@
   {
     "typeID": 96144,
     "materialTypeID": 30019,
-    "quantity": 450
+    "quantity": 300
   },
   {
     "typeID": 96144,
     "materialTypeID": 30021,
-    "quantity": 750
+    "quantity": 500
   },
   {
     "typeID": 96144,
     "materialTypeID": 30024,
-    "quantity": 450
+    "quantity": 300
   },
   {
     "typeID": 96144,
     "materialTypeID": 30252,
-    "quantity": 150
+    "quantity": 100
   },
   {
     "typeID": 96144,
     "materialTypeID": 30254,
-    "quantity": 750
+    "quantity": 500
   },
   {
     "typeID": 96144,
@@ -236217,12 +236217,12 @@
   {
     "typeID": 96145,
     "materialTypeID": 25600,
-    "quantity": 125
+    "quantity": 150
   },
   {
     "typeID": 96145,
     "materialTypeID": 25601,
-    "quantity": 150
+    "quantity": 125
   },
   {
     "typeID": 96145,
@@ -236237,27 +236237,27 @@
   {
     "typeID": 96145,
     "materialTypeID": 30019,
-    "quantity": 2250
+    "quantity": 1500
   },
   {
     "typeID": 96145,
     "materialTypeID": 30021,
-    "quantity": 3750
+    "quantity": 2500
   },
   {
     "typeID": 96145,
     "materialTypeID": 30024,
-    "quantity": 2250
+    "quantity": 1500
   },
   {
     "typeID": 96145,
     "materialTypeID": 30252,
-    "quantity": 750
+    "quantity": 500
   },
   {
     "typeID": 96145,
     "materialTypeID": 30254,
-    "quantity": 3750
+    "quantity": 2500
   },
   {
     "typeID": 96145,
