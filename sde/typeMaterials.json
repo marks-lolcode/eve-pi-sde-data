@@ -237730,6 +237730,726 @@
     "quantity": 4
   },
   {
+    "typeID": 98229,
+    "materialTypeID": 48927,
+    "quantity": 1
+  },
+  {
+    "typeID": 98230,
+    "materialTypeID": 48927,
+    "quantity": 1
+  },
+  {
+    "typeID": 98231,
+    "materialTypeID": 48927,
+    "quantity": 1
+  },
+  {
+    "typeID": 98707,
+    "materialTypeID": 34,
+    "quantity": 8071
+  },
+  {
+    "typeID": 98707,
+    "materialTypeID": 35,
+    "quantity": 7488
+  },
+  {
+    "typeID": 98707,
+    "materialTypeID": 36,
+    "quantity": 219
+  },
+  {
+    "typeID": 98707,
+    "materialTypeID": 37,
+    "quantity": 2
+  },
+  {
+    "typeID": 98708,
+    "materialTypeID": 34,
+    "quantity": 13467
+  },
+  {
+    "typeID": 98708,
+    "materialTypeID": 35,
+    "quantity": 8383
+  },
+  {
+    "typeID": 98708,
+    "materialTypeID": 36,
+    "quantity": 570
+  },
+  {
+    "typeID": 98708,
+    "materialTypeID": 37,
+    "quantity": 18
+  },
+  {
+    "typeID": 98708,
+    "materialTypeID": 38,
+    "quantity": 3
+  },
+  {
+    "typeID": 98708,
+    "materialTypeID": 39,
+    "quantity": 16
+  },
+  {
+    "typeID": 98709,
+    "materialTypeID": 34,
+    "quantity": 840
+  },
+  {
+    "typeID": 98709,
+    "materialTypeID": 35,
+    "quantity": 183
+  },
+  {
+    "typeID": 98709,
+    "materialTypeID": 36,
+    "quantity": 470
+  },
+  {
+    "typeID": 98709,
+    "materialTypeID": 37,
+    "quantity": 4
+  },
+  {
+    "typeID": 98709,
+    "materialTypeID": 40,
+    "quantity": 4
+  },
+  {
+    "typeID": 98710,
+    "materialTypeID": 34,
+    "quantity": 949
+  },
+  {
+    "typeID": 98710,
+    "materialTypeID": 40,
+    "quantity": 2
+  },
+  {
+    "typeID": 98711,
+    "materialTypeID": 34,
+    "quantity": 949
+  },
+  {
+    "typeID": 98711,
+    "materialTypeID": 40,
+    "quantity": 2
+  },
+  {
+    "typeID": 98712,
+    "materialTypeID": 34,
+    "quantity": 862
+  },
+  {
+    "typeID": 98712,
+    "materialTypeID": 35,
+    "quantity": 792
+  },
+  {
+    "typeID": 98712,
+    "materialTypeID": 36,
+    "quantity": 529
+  },
+  {
+    "typeID": 98713,
+    "materialTypeID": 34,
+    "quantity": 2271
+  },
+  {
+    "typeID": 98713,
+    "materialTypeID": 35,
+    "quantity": 1063
+  },
+  {
+    "typeID": 98713,
+    "materialTypeID": 36,
+    "quantity": 906
+  },
+  {
+    "typeID": 98713,
+    "materialTypeID": 37,
+    "quantity": 1
+  },
+  {
+    "typeID": 98713,
+    "materialTypeID": 38,
+    "quantity": 4
+  },
+  {
+    "typeID": 98714,
+    "materialTypeID": 35,
+    "quantity": 1327
+  },
+  {
+    "typeID": 98714,
+    "materialTypeID": 36,
+    "quantity": 481
+  },
+  {
+    "typeID": 98714,
+    "materialTypeID": 37,
+    "quantity": 113
+  },
+  {
+    "typeID": 98715,
+    "materialTypeID": 36,
+    "quantity": 1327
+  },
+  {
+    "typeID": 98715,
+    "materialTypeID": 37,
+    "quantity": 481
+  },
+  {
+    "typeID": 98715,
+    "materialTypeID": 38,
+    "quantity": 113
+  },
+  {
+    "typeID": 98716,
+    "materialTypeID": 34,
+    "quantity": 242
+  },
+  {
+    "typeID": 98716,
+    "materialTypeID": 35,
+    "quantity": 148
+  },
+  {
+    "typeID": 98716,
+    "materialTypeID": 36,
+    "quantity": 569
+  },
+  {
+    "typeID": 98716,
+    "materialTypeID": 39,
+    "quantity": 2
+  },
+  {
+    "typeID": 98716,
+    "materialTypeID": 40,
+    "quantity": 2
+  },
+  {
+    "typeID": 98717,
+    "materialTypeID": 34,
+    "quantity": 3818
+  },
+  {
+    "typeID": 98717,
+    "materialTypeID": 35,
+    "quantity": 3477
+  },
+  {
+    "typeID": 98717,
+    "materialTypeID": 36,
+    "quantity": 3
+  },
+  {
+    "typeID": 98717,
+    "materialTypeID": 37,
+    "quantity": 2
+  },
+  {
+    "typeID": 98718,
+    "materialTypeID": 34,
+    "quantity": 4662
+  },
+  {
+    "typeID": 98718,
+    "materialTypeID": 35,
+    "quantity": 1857
+  },
+  {
+    "typeID": 98718,
+    "materialTypeID": 36,
+    "quantity": 1027
+  },
+  {
+    "typeID": 98718,
+    "materialTypeID": 37,
+    "quantity": 44
+  },
+  {
+    "typeID": 98718,
+    "materialTypeID": 38,
+    "quantity": 51
+  },
+  {
+    "typeID": 98719,
+    "materialTypeID": 37,
+    "quantity": 1327
+  },
+  {
+    "typeID": 98719,
+    "materialTypeID": 38,
+    "quantity": 481
+  },
+  {
+    "typeID": 98719,
+    "materialTypeID": 39,
+    "quantity": 228
+  },
+  {
+    "typeID": 98720,
+    "materialTypeID": 34,
+    "quantity": 1677
+  },
+  {
+    "typeID": 98720,
+    "materialTypeID": 35,
+    "quantity": 561
+  },
+  {
+    "typeID": 98720,
+    "materialTypeID": 36,
+    "quantity": 488
+  },
+  {
+    "typeID": 98720,
+    "materialTypeID": 37,
+    "quantity": 404
+  },
+  {
+    "typeID": 98720,
+    "materialTypeID": 38,
+    "quantity": 6
+  },
+  {
+    "typeID": 98721,
+    "materialTypeID": 34,
+    "quantity": 5030
+  },
+  {
+    "typeID": 98721,
+    "materialTypeID": 35,
+    "quantity": 78
+  },
+  {
+    "typeID": 98721,
+    "materialTypeID": 37,
+    "quantity": 2
+  },
+  {
+    "typeID": 98722,
+    "materialTypeID": 34,
+    "quantity": 19884
+  },
+  {
+    "typeID": 98722,
+    "materialTypeID": 35,
+    "quantity": 8922
+  },
+  {
+    "typeID": 98722,
+    "materialTypeID": 36,
+    "quantity": 1113
+  },
+  {
+    "typeID": 98722,
+    "materialTypeID": 37,
+    "quantity": 49
+  },
+  {
+    "typeID": 98722,
+    "materialTypeID": 38,
+    "quantity": 24
+  },
+  {
+    "typeID": 98722,
+    "materialTypeID": 39,
+    "quantity": 4
+  },
+  {
+    "typeID": 98722,
+    "materialTypeID": 40,
+    "quantity": 2
+  },
+  {
+    "typeID": 98723,
+    "materialTypeID": 25597,
+    "quantity": 75
+  },
+  {
+    "typeID": 98723,
+    "materialTypeID": 25599,
+    "quantity": 60
+  },
+  {
+    "typeID": 98723,
+    "materialTypeID": 25600,
+    "quantity": 30
+  },
+  {
+    "typeID": 98723,
+    "materialTypeID": 25601,
+    "quantity": 25
+  },
+  {
+    "typeID": 98723,
+    "materialTypeID": 25603,
+    "quantity": 30
+  },
+  {
+    "typeID": 98723,
+    "materialTypeID": 25604,
+    "quantity": 25
+  },
+  {
+    "typeID": 98723,
+    "materialTypeID": 25605,
+    "quantity": 30
+  },
+  {
+    "typeID": 98723,
+    "materialTypeID": 25606,
+    "quantity": 30
+  },
+  {
+    "typeID": 98723,
+    "materialTypeID": 30019,
+    "quantity": 300
+  },
+  {
+    "typeID": 98723,
+    "materialTypeID": 30021,
+    "quantity": 500
+  },
+  {
+    "typeID": 98723,
+    "materialTypeID": 30024,
+    "quantity": 300
+  },
+  {
+    "typeID": 98723,
+    "materialTypeID": 30252,
+    "quantity": 100
+  },
+  {
+    "typeID": 98723,
+    "materialTypeID": 30254,
+    "quantity": 500
+  },
+  {
+    "typeID": 98723,
+    "materialTypeID": 30304,
+    "quantity": 500
+  },
+  {
+    "typeID": 98723,
+    "materialTypeID": 30305,
+    "quantity": 500
+  },
+  {
+    "typeID": 98724,
+    "materialTypeID": 25597,
+    "quantity": 375
+  },
+  {
+    "typeID": 98724,
+    "materialTypeID": 25599,
+    "quantity": 300
+  },
+  {
+    "typeID": 98724,
+    "materialTypeID": 25600,
+    "quantity": 150
+  },
+  {
+    "typeID": 98724,
+    "materialTypeID": 25601,
+    "quantity": 125
+  },
+  {
+    "typeID": 98724,
+    "materialTypeID": 25603,
+    "quantity": 150
+  },
+  {
+    "typeID": 98724,
+    "materialTypeID": 25604,
+    "quantity": 125
+  },
+  {
+    "typeID": 98724,
+    "materialTypeID": 25605,
+    "quantity": 150
+  },
+  {
+    "typeID": 98724,
+    "materialTypeID": 25606,
+    "quantity": 150
+  },
+  {
+    "typeID": 98724,
+    "materialTypeID": 30019,
+    "quantity": 1500
+  },
+  {
+    "typeID": 98724,
+    "materialTypeID": 30021,
+    "quantity": 2500
+  },
+  {
+    "typeID": 98724,
+    "materialTypeID": 30024,
+    "quantity": 1500
+  },
+  {
+    "typeID": 98724,
+    "materialTypeID": 30252,
+    "quantity": 500
+  },
+  {
+    "typeID": 98724,
+    "materialTypeID": 30254,
+    "quantity": 2500
+  },
+  {
+    "typeID": 98724,
+    "materialTypeID": 30304,
+    "quantity": 2500
+  },
+  {
+    "typeID": 98724,
+    "materialTypeID": 30305,
+    "quantity": 2500
+  },
+  {
+    "typeID": 98725,
+    "materialTypeID": 98723,
+    "quantity": 1
+  },
+  {
+    "typeID": 98726,
+    "materialTypeID": 98724,
+    "quantity": 1
+  },
+  {
+    "typeID": 98816,
+    "materialTypeID": 34,
+    "quantity": 19884
+  },
+  {
+    "typeID": 98816,
+    "materialTypeID": 35,
+    "quantity": 8922
+  },
+  {
+    "typeID": 98816,
+    "materialTypeID": 36,
+    "quantity": 1113
+  },
+  {
+    "typeID": 98816,
+    "materialTypeID": 37,
+    "quantity": 49
+  },
+  {
+    "typeID": 98816,
+    "materialTypeID": 38,
+    "quantity": 24
+  },
+  {
+    "typeID": 98816,
+    "materialTypeID": 39,
+    "quantity": 4
+  },
+  {
+    "typeID": 98816,
+    "materialTypeID": 40,
+    "quantity": 2
+  },
+  {
+    "typeID": 98817,
+    "materialTypeID": 34,
+    "quantity": 8071
+  },
+  {
+    "typeID": 98817,
+    "materialTypeID": 35,
+    "quantity": 7488
+  },
+  {
+    "typeID": 98817,
+    "materialTypeID": 36,
+    "quantity": 219
+  },
+  {
+    "typeID": 98817,
+    "materialTypeID": 37,
+    "quantity": 2
+  },
+  {
+    "typeID": 98823,
+    "materialTypeID": 34,
+    "quantity": 75
+  },
+  {
+    "typeID": 98823,
+    "materialTypeID": 35,
+    "quantity": 200
+  },
+  {
+    "typeID": 98823,
+    "materialTypeID": 36,
+    "quantity": 500
+  },
+  {
+    "typeID": 98823,
+    "materialTypeID": 37,
+    "quantity": 250
+  },
+  {
+    "typeID": 98823,
+    "materialTypeID": 38,
+    "quantity": 10
+  },
+  {
+    "typeID": 98823,
+    "materialTypeID": 40,
+    "quantity": 1
+  },
+  {
+    "typeID": 98824,
+    "materialTypeID": 34,
+    "quantity": 538
+  },
+  {
+    "typeID": 98824,
+    "materialTypeID": 35,
+    "quantity": 88
+  },
+  {
+    "typeID": 98824,
+    "materialTypeID": 36,
+    "quantity": 369
+  },
+  {
+    "typeID": 98824,
+    "materialTypeID": 37,
+    "quantity": 1
+  },
+  {
+    "typeID": 98824,
+    "materialTypeID": 38,
+    "quantity": 4
+  },
+  {
+    "typeID": 98825,
+    "materialTypeID": 37,
+    "quantity": 4
+  },
+  {
+    "typeID": 98826,
+    "materialTypeID": 34,
+    "quantity": 916
+  },
+  {
+    "typeID": 98826,
+    "materialTypeID": 35,
+    "quantity": 64
+  },
+  {
+    "typeID": 98826,
+    "materialTypeID": 36,
+    "quantity": 29
+  },
+  {
+    "typeID": 98826,
+    "materialTypeID": 38,
+    "quantity": 4
+  },
+  {
+    "typeID": 98827,
+    "materialTypeID": 34,
+    "quantity": 1890
+  },
+  {
+    "typeID": 98827,
+    "materialTypeID": 35,
+    "quantity": 456
+  },
+  {
+    "typeID": 98827,
+    "materialTypeID": 36,
+    "quantity": 179
+  },
+  {
+    "typeID": 98827,
+    "materialTypeID": 37,
+    "quantity": 6
+  },
+  {
+    "typeID": 98828,
+    "materialTypeID": 34,
+    "quantity": 3383
+  },
+  {
+    "typeID": 98828,
+    "materialTypeID": 35,
+    "quantity": 2769
+  },
+  {
+    "typeID": 98828,
+    "materialTypeID": 36,
+    "quantity": 181
+  },
+  {
+    "typeID": 98831,
+    "materialTypeID": 34,
+    "quantity": 716
+  },
+  {
+    "typeID": 98831,
+    "materialTypeID": 35,
+    "quantity": 154
+  },
+  {
+    "typeID": 98831,
+    "materialTypeID": 36,
+    "quantity": 370
+  },
+  {
+    "typeID": 98831,
+    "materialTypeID": 37,
+    "quantity": 3
+  },
+  {
+    "typeID": 98831,
+    "materialTypeID": 40,
+    "quantity": 4
+  },
+  {
+    "typeID": 98831,
+    "materialTypeID": 9840,
+    "quantity": 8
+  },
+  {
+    "typeID": 98831,
+    "materialTypeID": 9842,
+    "quantity": 14
+  },
+  {
+    "typeID": 98831,
+    "materialTypeID": 11399,
+    "quantity": 8
+  },
+  {
+    "typeID": 98831,
+    "materialTypeID": 11535,
+    "quantity": 6
+  },
+  {
+    "typeID": 98831,
+    "materialTypeID": 11541,
+    "quantity": 5
+  },
+  {
     "typeID": 98845,
     "materialTypeID": 34,
     "quantity": 776
@@ -237743,5 +238463,15 @@
     "typeID": 98845,
     "materialTypeID": 36,
     "quantity": 476
+  },
+  {
+    "typeID": 99299,
+    "materialTypeID": 34,
+    "quantity": 100000
+  },
+  {
+    "typeID": 99299,
+    "materialTypeID": 35,
+    "quantity": 50000
   }
 ]

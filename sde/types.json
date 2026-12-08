@@ -163858,7 +163858,7 @@
     "name": "Caldari Navy Large Shield Extender Blueprint",
     "groupID": 118,
     "volume": 0.01,
-    "published": false,
+    "published": true,
     "portionSize": 1,
     "metaGroupID": 4
   },
@@ -163876,7 +163876,7 @@
     "name": "Republic Fleet Large Shield Extender Blueprint",
     "groupID": 118,
     "volume": 0.01,
-    "published": false,
+    "published": true,
     "portionSize": 1,
     "metaGroupID": 4
   },
@@ -163903,7 +163903,7 @@
     "name": "Federation Navy Omnidirectional Tracking Link Blueprint",
     "groupID": 408,
     "volume": 0.01,
-    "published": false,
+    "published": true,
     "portionSize": 1,
     "metaGroupID": 4
   },
@@ -163921,7 +163921,7 @@
     "name": "Republic Fleet Target Painter Blueprint",
     "groupID": 504,
     "volume": 0.01,
-    "published": false,
+    "published": true,
     "portionSize": 1,
     "metaGroupID": 4
   },
@@ -434575,82 +434575,82 @@
   },
   {
     "typeID": 90697,
-    "name": "CPD-10N Nullsec Ice Storm Filament",
-    "groupID": 4041,
+    "name": "Expired CPD-10N Nullsec Ice Storm Filament",
+    "groupID": 4072,
     "volume": 0.1,
-    "published": true,
+    "published": false,
     "portionSize": 1,
     "metaGroupID": 1
   },
   {
     "typeID": 90698,
-    "name": "CMT-05N Nullsec Ice Storm Filament",
-    "groupID": 4041,
+    "name": "Expired CMT-05N Nullsec Ice Storm Filament",
+    "groupID": 4072,
     "volume": 0.1,
-    "published": true,
+    "published": false,
     "portionSize": 1,
     "metaGroupID": 1
   },
   {
     "typeID": 90699,
-    "name": "BLTZN-05L Lowsec Ice Storm Filament",
-    "groupID": 4041,
+    "name": "Expired BLTZN-05L Lowsec Ice Storm Filament",
+    "groupID": 4072,
     "volume": 0.1,
-    "published": true,
+    "published": false,
     "portionSize": 1,
     "metaGroupID": 1
   },
   {
     "typeID": 90700,
-    "name": "VXN-01N Nullsec Ice Storm Filament",
-    "groupID": 4041,
+    "name": "Expired VXN-01N Nullsec Ice Storm Filament",
+    "groupID": 4072,
     "volume": 0.1,
-    "published": true,
+    "published": false,
     "portionSize": 1,
     "metaGroupID": 1
   },
   {
     "typeID": 90701,
-    "name": "RDLF-10L Lowsec Ice Storm Filament",
-    "groupID": 4041,
+    "name": "Expired RDLF-10L Lowsec Ice Storm Filament",
+    "groupID": 4072,
     "volume": 0.1,
-    "published": true,
+    "published": false,
     "portionSize": 1,
     "metaGroupID": 1
   },
   {
     "typeID": 90702,
-    "name": "PRNCR-10H Highsec Ice Storm Filament",
-    "groupID": 4041,
+    "name": "Expired PRNCR-10H Highsec Ice Storm Filament",
+    "groupID": 4072,
     "volume": 0.1,
-    "published": true,
+    "published": false,
     "portionSize": 1,
     "metaGroupID": 1
   },
   {
     "typeID": 90703,
-    "name": "DSHR-01H Highsec Ice Storm Filament",
-    "groupID": 4041,
+    "name": "Expired DSHR-01H Highsec Ice Storm Filament",
+    "groupID": 4072,
     "volume": 0.1,
-    "published": true,
+    "published": false,
     "portionSize": 1,
     "metaGroupID": 1
   },
   {
     "typeID": 90704,
-    "name": "DNNR-01L Lowsec Ice Storm Filament",
-    "groupID": 4041,
+    "name": "Expired DNNR-01L Lowsec Ice Storm Filament",
+    "groupID": 4072,
     "volume": 0.1,
-    "published": true,
+    "published": false,
     "portionSize": 1,
     "metaGroupID": 1
   },
   {
     "typeID": 90705,
-    "name": "DNCR-05H Highsec Ice Storm Filament",
-    "groupID": 4041,
+    "name": "Expired DNCR-05H Highsec Ice Storm Filament",
+    "groupID": 4072,
     "volume": 0.1,
-    "published": true,
+    "published": false,
     "portionSize": 1,
     "metaGroupID": 1
   },
@@ -434737,16 +434737,16 @@
   },
   {
     "typeID": 90736,
-    "name": "Ice Storm Filaments Crate",
+    "name": "Yoiul Y127 Ice Storm Filaments Crate",
     "groupID": 1194,
     "volume": 1.0,
-    "published": true,
+    "published": false,
     "portionSize": 1,
     "metaGroupID": 1
   },
   {
     "typeID": 90737,
-    "name": "Expired Yoiul Festival Booster Crate",
+    "name": "Yoiul Festival Y127 Booster Crate",
     "groupID": 1194,
     "volume": 1.0,
     "published": false,
@@ -434755,7 +434755,7 @@
   },
   {
     "typeID": 90738,
-    "name": "Expired Yoiul Festival Brainfreeze Crate",
+    "name": "Yoiul Y127 Yoiul Festival Brainfreeze Crate",
     "groupID": 1194,
     "volume": 1.0,
     "published": false,
@@ -434782,55 +434782,55 @@
   },
   {
     "typeID": 90741,
-    "name": "ORE Green Salvage Package",
+    "name": "Yoiul Y127 ORE Green Salvage Package",
     "groupID": 1194,
     "volume": 1.0,
-    "published": true,
+    "published": false,
     "portionSize": 1,
     "metaGroupID": 1
   },
   {
     "typeID": 90742,
-    "name": "ORE White Salvage Package",
+    "name": "Yoiul Y127 ORE White Salvage Package",
     "groupID": 1194,
     "volume": 1.0,
-    "published": true,
+    "published": false,
     "portionSize": 1,
     "metaGroupID": 1
   },
   {
     "typeID": 90743,
-    "name": "ORE Red Salvage Package",
+    "name": "Yoiul Y127 ORE Red Salvage Package",
     "groupID": 1194,
     "volume": 1.0,
-    "published": true,
+    "published": false,
     "portionSize": 1,
     "metaGroupID": 1
   },
   {
     "typeID": 90744,
-    "name": "Peculiar Icebound Salvage",
+    "name": "Yoiul Y127 Peculiar Icebound Salvage",
     "groupID": 1194,
     "volume": 1.0,
-    "published": true,
+    "published": false,
     "portionSize": 1,
     "metaGroupID": 1
   },
   {
     "typeID": 90745,
-    "name": "Rare Icebound Salvage",
+    "name": "Yoiul Y127 Rare Icebound Salvage",
     "groupID": 1194,
     "volume": 1.0,
-    "published": true,
+    "published": false,
     "portionSize": 1,
     "metaGroupID": 1
   },
   {
     "typeID": 90746,
-    "name": "Unusual Icebound Salvage",
+    "name": "Yoiul Y127 Unusual Icebound Salvage",
     "groupID": 1194,
     "volume": 1.0,
-    "published": true,
+    "published": false,
     "portionSize": 1,
     "metaGroupID": 1
   },
@@ -435457,7 +435457,7 @@
   },
   {
     "typeID": 90816,
-    "name": "Express Tool-Swiper",
+    "name": "Tool-Swiper",
     "groupID": 4949,
     "volume": 28600.0,
     "published": false,
@@ -435502,7 +435502,7 @@
   },
   {
     "typeID": 90821,
-    "name": "Express Power-Drainer",
+    "name": "Power-Drainer",
     "groupID": 4949,
     "volume": 28600.0,
     "published": false,
@@ -435961,28 +435961,28 @@
   },
   {
     "typeID": 90894,
-    "name": "Cryostorm Clarifier",
+    "name": "Expired Cryostorm Clarifier",
     "groupID": 4972,
     "volume": 0.1,
-    "published": true,
+    "published": false,
     "portionSize": 1,
     "metaGroupID": 1
   },
   {
     "typeID": 90895,
-    "name": "Cryostorm Mapper",
+    "name": "Expired Cryostorm Mapper",
     "groupID": 4972,
     "volume": 0.1,
-    "published": true,
+    "published": false,
     "portionSize": 1,
     "metaGroupID": 1
   },
   {
     "typeID": 90896,
-    "name": "Cryostorm Reconciler",
+    "name": "Expired Cryostorm Reconciler",
     "groupID": 4972,
     "volume": 0.1,
-    "published": true,
+    "published": false,
     "portionSize": 1,
     "metaGroupID": 1
   },
@@ -436006,28 +436006,28 @@
   },
   {
     "typeID": 91019,
-    "name": "Cryostatic Estimator",
+    "name": "Expired Cryostatic Estimator",
     "groupID": 4972,
     "volume": 0.1,
-    "published": true,
+    "published": false,
     "portionSize": 1,
     "metaGroupID": 1
   },
   {
     "typeID": 91020,
-    "name": "Cryostatic Suppressor",
+    "name": "Expired Cryostatic Suppressor",
     "groupID": 4972,
     "volume": 0.1,
-    "published": true,
+    "published": false,
     "portionSize": 1,
     "metaGroupID": 1
   },
   {
     "typeID": 91021,
-    "name": "Cryostatic Nullifier",
+    "name": "Expired Cryostatic Nullifier",
     "groupID": 4972,
     "volume": 0.1,
-    "published": true,
+    "published": false,
     "portionSize": 1,
     "metaGroupID": 1
   },
@@ -436123,55 +436123,55 @@
   },
   {
     "typeID": 91082,
-    "name": "Cryograph Diffractor",
+    "name": "Expired Cryograph Diffractor",
     "groupID": 4972,
     "volume": 0.1,
-    "published": true,
+    "published": false,
     "portionSize": 1,
     "metaGroupID": 1
   },
   {
     "typeID": 91083,
-    "name": "Cryograph Exactor",
+    "name": "Expired Cryograph Exactor",
     "groupID": 4972,
     "volume": 0.1,
-    "published": true,
+    "published": false,
     "portionSize": 1,
     "metaGroupID": 1
   },
   {
     "typeID": 91084,
-    "name": "Cryograph Resolver",
+    "name": "Expired Cryograph Resolver",
     "groupID": 4972,
     "volume": 0.1,
-    "published": true,
+    "published": false,
     "portionSize": 1,
     "metaGroupID": 1
   },
   {
     "typeID": 91085,
-    "name": "ORE Faded Cache",
+    "name": "Yoiul Y127 ORE Faded Cache",
     "groupID": 1194,
     "volume": 1.0,
-    "published": true,
+    "published": false,
     "portionSize": 1,
     "metaGroupID": 1
   },
   {
     "typeID": 91086,
-    "name": "ORE Friable Cache",
+    "name": "Yoiul Y127 ORE Friable Cache",
     "groupID": 1194,
     "volume": 1.0,
-    "published": true,
+    "published": false,
     "portionSize": 1,
     "metaGroupID": 1
   },
   {
     "typeID": 91087,
-    "name": "ORE Fresh Cache",
+    "name": "Yoiul Y127 ORE Fresh Cache",
     "groupID": 1194,
     "volume": 1.0,
-    "published": true,
+    "published": false,
     "portionSize": 1,
     "metaGroupID": 1
   },
@@ -436870,10 +436870,10 @@
   },
   {
     "typeID": 91204,
-    "name": "Verity Tech Crate",
+    "name": "Yoiul Y127 Verity Tech Crate",
     "groupID": 1194,
     "volume": 1.0,
-    "published": true,
+    "published": false,
     "portionSize": 1,
     "metaGroupID": 1
   },
@@ -461610,6 +461610,330 @@
     "metaGroupID": 1
   },
   {
+    "typeID": 98229,
+    "name": "Basic 'Brainfreeze' Cerebral Accelerator",
+    "groupID": 303,
+    "volume": 1.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 19
+  },
+  {
+    "typeID": 98230,
+    "name": "Potent 'Brainfreeze' Cerebral Accelerator",
+    "groupID": 303,
+    "volume": 1.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 19
+  },
+  {
+    "typeID": 98231,
+    "name": "Extended 'Brainfreeze' Cerebral Accelerator",
+    "groupID": 303,
+    "volume": 1.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 19
+  },
+  {
+    "typeID": 98232,
+    "name": "Wightstorm Sunyata Booster I",
+    "groupID": 303,
+    "volume": 1.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 19
+  },
+  {
+    "typeID": 98233,
+    "name": "Wightstorm Sunyata Booster II",
+    "groupID": 303,
+    "volume": 1.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 19
+  },
+  {
+    "typeID": 98234,
+    "name": "Wightstorm Sunyata Booster III",
+    "groupID": 303,
+    "volume": 1.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 19
+  },
+  {
+    "typeID": 98235,
+    "name": "Wightstorm Sunyata Booster IV",
+    "groupID": 303,
+    "volume": 1.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 19
+  },
+  {
+    "typeID": 98236,
+    "name": "Wightstorm Nirvana Booster I",
+    "groupID": 303,
+    "volume": 1.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 19
+  },
+  {
+    "typeID": 98237,
+    "name": "Wightstorm Nirvana Booster II",
+    "groupID": 303,
+    "volume": 1.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 19
+  },
+  {
+    "typeID": 98238,
+    "name": "Wightstorm Nirvana Booster III",
+    "groupID": 303,
+    "volume": 1.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 19
+  },
+  {
+    "typeID": 98239,
+    "name": "Wightstorm Nirvana Booster IV",
+    "groupID": 303,
+    "volume": 1.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 19
+  },
+  {
+    "typeID": 98240,
+    "name": "Wightstorm Rapture Booster I",
+    "groupID": 303,
+    "volume": 1.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 19
+  },
+  {
+    "typeID": 98241,
+    "name": "Wightstorm Rapture Booster II",
+    "groupID": 303,
+    "volume": 1.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 19
+  },
+  {
+    "typeID": 98242,
+    "name": "Wightstorm Rapture Booster III",
+    "groupID": 303,
+    "volume": 1.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 19
+  },
+  {
+    "typeID": 98243,
+    "name": "Wightstorm Rapture Booster IV",
+    "groupID": 303,
+    "volume": 1.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 19
+  },
+  {
+    "typeID": 98244,
+    "name": "Wightstorm Cetana Booster I",
+    "groupID": 303,
+    "volume": 1.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 19
+  },
+  {
+    "typeID": 98245,
+    "name": "Wightstorm Cetana Booster II",
+    "groupID": 303,
+    "volume": 1.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 19
+  },
+  {
+    "typeID": 98246,
+    "name": "Wightstorm Cetana Booster III",
+    "groupID": 303,
+    "volume": 1.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 19
+  },
+  {
+    "typeID": 98247,
+    "name": "Wightstorm Cetana Booster IV",
+    "groupID": 303,
+    "volume": 1.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 19
+  },
+  {
+    "typeID": 98248,
+    "name": "Wightstorm Vitarka Booster I",
+    "groupID": 303,
+    "volume": 1.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 19
+  },
+  {
+    "typeID": 98249,
+    "name": "Wightstorm Vitarka Booster II",
+    "groupID": 303,
+    "volume": 1.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 19
+  },
+  {
+    "typeID": 98250,
+    "name": "Wightstorm Vitarka Booster III",
+    "groupID": 303,
+    "volume": 1.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 19
+  },
+  {
+    "typeID": 98251,
+    "name": "Wightstorm Vitarka Booster IV",
+    "groupID": 303,
+    "volume": 1.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 19
+  },
+  {
+    "typeID": 98252,
+    "name": "Wightstorm Manasikara Booster I",
+    "groupID": 303,
+    "volume": 1.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 19
+  },
+  {
+    "typeID": 98253,
+    "name": "Wightstorm Manasikara Booster II",
+    "groupID": 303,
+    "volume": 1.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 19
+  },
+  {
+    "typeID": 98254,
+    "name": "Wightstorm Manasikara Booster III",
+    "groupID": 303,
+    "volume": 1.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 19
+  },
+  {
+    "typeID": 98255,
+    "name": "Wightstorm Manasikara Booster IV",
+    "groupID": 303,
+    "volume": 1.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 19
+  },
+  {
+    "typeID": 98256,
+    "name": "CPD-10N Nullsec Ice Storm Filament",
+    "groupID": 4041,
+    "volume": 0.1,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 98257,
+    "name": "CMT-05N Nullsec Ice Storm Filament",
+    "groupID": 4041,
+    "volume": 0.1,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 98258,
+    "name": "BLTZN-05L Lowsec Ice Storm Filament",
+    "groupID": 4041,
+    "volume": 0.1,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 98259,
+    "name": "VXN-01N Nullsec Ice Storm Filament",
+    "groupID": 4041,
+    "volume": 0.1,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 98260,
+    "name": "RDLF-10L Lowsec Ice Storm Filament",
+    "groupID": 4041,
+    "volume": 0.1,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 98261,
+    "name": "PRNCR-10H Highsec Ice Storm Filament",
+    "groupID": 4041,
+    "volume": 0.1,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 98262,
+    "name": "DSHR-01H Highsec Ice Storm Filament",
+    "groupID": 4041,
+    "volume": 0.1,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 98263,
+    "name": "DNNR-01L Lowsec Ice Storm Filament",
+    "groupID": 4041,
+    "volume": 0.1,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 98264,
+    "name": "DNCR-05H Highsec Ice Storm Filament",
+    "groupID": 4041,
+    "volume": 0.1,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
     "typeID": 98268,
     "name": "Akoman Sanguinary Savant SKIN",
     "groupID": 1950,
@@ -461623,6 +461947,204 @@
     "name": "CSM 21 Voter Background",
     "groupID": 5082,
     "volume": 0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 98271,
+    "name": "Cryograph Diffractor",
+    "groupID": 4972,
+    "volume": 0.1,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 98272,
+    "name": "Cryograph Exactor",
+    "groupID": 4972,
+    "volume": 0.1,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 98273,
+    "name": "Cryograph Resolver",
+    "groupID": 4972,
+    "volume": 0.1,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 98274,
+    "name": "Cryostatic Estimator",
+    "groupID": 4972,
+    "volume": 0.1,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 98275,
+    "name": "Cryostatic Suppressor",
+    "groupID": 4972,
+    "volume": 0.1,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 98276,
+    "name": "Cryostatic Nullifier",
+    "groupID": 4972,
+    "volume": 0.1,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 98277,
+    "name": "Cryostorm Clarifier",
+    "groupID": 4972,
+    "volume": 0.1,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 98278,
+    "name": "Cryostorm Mapper",
+    "groupID": 4972,
+    "volume": 0.1,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 98279,
+    "name": "Cryostorm Reconciler",
+    "groupID": 4972,
+    "volume": 0.1,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 98280,
+    "name": "Ice Storm Filaments Crate",
+    "groupID": 1194,
+    "volume": 1.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 98281,
+    "name": "Yoiul Festival Booster Crate",
+    "groupID": 1194,
+    "volume": 1.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 98282,
+    "name": "Yoiul Festival Brainfreeze Crate",
+    "groupID": 1194,
+    "volume": 1.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 98283,
+    "name": "ORE Green Salvage Package",
+    "groupID": 1194,
+    "volume": 1.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 98284,
+    "name": "ORE White Salvage Package",
+    "groupID": 1194,
+    "volume": 1.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 98285,
+    "name": "ORE Red Salvage Package",
+    "groupID": 1194,
+    "volume": 1.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 98286,
+    "name": "Peculiar Icebound Salvage",
+    "groupID": 1194,
+    "volume": 1.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 98287,
+    "name": "Rare Icebound Salvage",
+    "groupID": 1194,
+    "volume": 1.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 98288,
+    "name": "Unusual Icebound Salvage",
+    "groupID": 1194,
+    "volume": 1.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 98289,
+    "name": "Verity Tech Crate",
+    "groupID": 1194,
+    "volume": 1.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 98290,
+    "name": "ORE Faded Cache",
+    "groupID": 1194,
+    "volume": 1.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 98291,
+    "name": "ORE Friable Cache",
+    "groupID": 1194,
+    "volume": 1.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 98292,
+    "name": "ORE Fresh Cache",
+    "groupID": 1194,
+    "volume": 1.0,
     "published": true,
     "portionSize": 1,
     "metaGroupID": 1
@@ -462708,6 +463230,519 @@
     "metaGroupID": 1
   },
   {
+    "typeID": 98707,
+    "name": "Cryonic Thermal Shield Hardener",
+    "groupID": 77,
+    "volume": 5.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 4
+  },
+  {
+    "typeID": 98708,
+    "name": "Cryonic Thermal Armor Hardener",
+    "groupID": 328,
+    "volume": 5.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 4
+  },
+  {
+    "typeID": 98709,
+    "name": "Cryonic Target Painter",
+    "groupID": 379,
+    "volume": 5.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 4
+  },
+  {
+    "typeID": 98710,
+    "name": "Cryonic Tracking Computer",
+    "groupID": 213,
+    "volume": 5.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 4
+  },
+  {
+    "typeID": 98711,
+    "name": "Cryonic Missile Guidance Computer",
+    "groupID": 1396,
+    "volume": 5.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 4
+  },
+  {
+    "typeID": 98712,
+    "name": "Cryonic Stasis Webifier",
+    "groupID": 65,
+    "volume": 5.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 4
+  },
+  {
+    "typeID": 98713,
+    "name": "Cryonic Medium Armor Repairer",
+    "groupID": 62,
+    "volume": 10.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 4
+  },
+  {
+    "typeID": 98714,
+    "name": "Cryonic Medium Shield Booster",
+    "groupID": 40,
+    "volume": 10.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 4
+  },
+  {
+    "typeID": 98715,
+    "name": "Cryonic Large Shield Booster",
+    "groupID": 40,
+    "volume": 25.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 4
+  },
+  {
+    "typeID": 98716,
+    "name": "Cryonic Medium Capacitor Booster",
+    "groupID": 76,
+    "volume": 10.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 4
+  },
+  {
+    "typeID": 98717,
+    "name": "Cryonic 10MN Afterburner",
+    "groupID": 46,
+    "volume": 5.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 4
+  },
+  {
+    "typeID": 98718,
+    "name": "Cryonic Large Armor Repairer",
+    "groupID": 62,
+    "volume": 50.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 4
+  },
+  {
+    "typeID": 98719,
+    "name": "Cryonic X-Large Shield Booster",
+    "groupID": 40,
+    "volume": 50.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 4
+  },
+  {
+    "typeID": 98720,
+    "name": "Cryonic Heavy Capacitor Booster",
+    "groupID": 76,
+    "volume": 20.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 4
+  },
+  {
+    "typeID": 98721,
+    "name": "Cryonic Sensor Booster",
+    "groupID": 212,
+    "volume": 5.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 4
+  },
+  {
+    "typeID": 98722,
+    "name": "Cryonic 100MN Afterburner",
+    "groupID": 46,
+    "volume": 5.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 4
+  },
+  {
+    "typeID": 98723,
+    "name": "Medium Cryonic Synchronizer",
+    "groupID": 5140,
+    "volume": 5.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 4
+  },
+  {
+    "typeID": 98724,
+    "name": "Large Cryonic Synchronizer",
+    "groupID": 5140,
+    "volume": 5.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 4
+  },
+  {
+    "typeID": 98725,
+    "name": "Kattar's Modified Medium Cryonic Synchronizer",
+    "groupID": 5140,
+    "volume": 5.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 5
+  },
+  {
+    "typeID": 98726,
+    "name": "Kattar's Modified Large Cryonic Synchronizer",
+    "groupID": 5140,
+    "volume": 5.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 5
+  },
+  {
+    "typeID": 98749,
+    "name": "Medium Cryonic Synchronizer Blueprint",
+    "groupID": 787,
+    "volume": 0.01,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 4
+  },
+  {
+    "typeID": 98750,
+    "name": "Large Cryonic Synchronizer Blueprint",
+    "groupID": 787,
+    "volume": 0.01,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 4
+  },
+  {
+    "typeID": 98751,
+    "name": "Kattar's Modified Medium Cryonic Synchronizer Blueprint",
+    "groupID": 787,
+    "volume": 0.01,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 5
+  },
+  {
+    "typeID": 98752,
+    "name": "Kattar's Modified Large Cryonic Synchronizer Blueprint",
+    "groupID": 787,
+    "volume": 0.01,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 5
+  },
+  {
+    "typeID": 98753,
+    "name": "Cryonic Thermal Shield Hardener Blueprint",
+    "groupID": 157,
+    "volume": 0.01,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 4
+  },
+  {
+    "typeID": 98754,
+    "name": "Cryonic Thermal Armor Hardener Blueprint",
+    "groupID": 348,
+    "volume": 0.01,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 4
+  },
+  {
+    "typeID": 98755,
+    "name": "Cryonic Target Painter Blueprint",
+    "groupID": 504,
+    "volume": 0.01,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 4
+  },
+  {
+    "typeID": 98756,
+    "name": "Cryonic Tracking Computer Blueprint",
+    "groupID": 224,
+    "volume": 0.01,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 4
+  },
+  {
+    "typeID": 98757,
+    "name": "Cryonic Missile Guidance Computer Blueprint",
+    "groupID": 1399,
+    "volume": 0.01,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 4
+  },
+  {
+    "typeID": 98758,
+    "name": "Cryonic Stasis Webifier Blueprint",
+    "groupID": 145,
+    "volume": 0.01,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 4
+  },
+  {
+    "typeID": 98759,
+    "name": "Cryonic Medium Armor Repairer Blueprint",
+    "groupID": 142,
+    "volume": 0.01,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 4
+  },
+  {
+    "typeID": 98760,
+    "name": "Cryonic Medium Shield Booster Blueprint",
+    "groupID": 120,
+    "volume": 0.01,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 4
+  },
+  {
+    "typeID": 98761,
+    "name": "Cryonic Large Shield Booster Blueprint",
+    "groupID": 120,
+    "volume": 0.01,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 4
+  },
+  {
+    "typeID": 98762,
+    "name": "Cryonic Medium Capacitor Booster Blueprint",
+    "groupID": 156,
+    "volume": 0.01,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 4
+  },
+  {
+    "typeID": 98763,
+    "name": "Cryonic 10MN Afterburner Blueprint",
+    "groupID": 126,
+    "volume": 0.01,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 4
+  },
+  {
+    "typeID": 98764,
+    "name": "Cryonic Large Armor Repairer Blueprint",
+    "groupID": 142,
+    "volume": 0.01,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 4
+  },
+  {
+    "typeID": 98765,
+    "name": "Cryonic X-Large Shield Booster Blueprint",
+    "groupID": 120,
+    "volume": 0.01,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 4
+  },
+  {
+    "typeID": 98766,
+    "name": "Cryonic Heavy Capacitor Booster Blueprint",
+    "groupID": 156,
+    "volume": 0.01,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 4
+  },
+  {
+    "typeID": 98767,
+    "name": "Cryonic Sensor Booster Blueprint",
+    "groupID": 223,
+    "volume": 0.01,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 4
+  },
+  {
+    "typeID": 98768,
+    "name": "Cryonic 100MN Afterburner Blueprint",
+    "groupID": 126,
+    "volume": 0.01,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 4
+  },
+  {
+    "typeID": 98769,
+    "name": "Men's Yoiul Kattar Breather",
+    "groupID": 4057,
+    "volume": 0.1,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 98770,
+    "name": "Women's Yoiul Kattar Breather",
+    "groupID": 4057,
+    "volume": 0.1,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 98816,
+    "name": "True Sansha 100MN Afterburner",
+    "groupID": 46,
+    "volume": 5.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 4
+  },
+  {
+    "typeID": 98817,
+    "name": "True Sansha Reactive Shield Hardener",
+    "groupID": 5272,
+    "volume": 25.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 4
+  },
+  {
+    "typeID": 98823,
+    "name": "True Sansha Multispectrum Shield Hardener",
+    "groupID": 77,
+    "volume": 5.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 4
+  },
+  {
+    "typeID": 98824,
+    "name": "True Sansha Tracking Enhancer",
+    "groupID": 211,
+    "volume": 5.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 4
+  },
+  {
+    "typeID": 98825,
+    "name": "True Sansha Overdrive Injector",
+    "groupID": 764,
+    "volume": 5.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 4
+  },
+  {
+    "typeID": 98826,
+    "name": "True Sansha Small Shield Extender",
+    "groupID": 38,
+    "volume": 5.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 4
+  },
+  {
+    "typeID": 98827,
+    "name": "True Sansha Medium Shield Extender",
+    "groupID": 38,
+    "volume": 10.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 4
+  },
+  {
+    "typeID": 98828,
+    "name": "True Sansha Large Shield Extender",
+    "groupID": 38,
+    "volume": 20.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 4
+  },
+  {
+    "typeID": 98831,
+    "name": "Kattar’s Modified Tracking Disruptor",
+    "groupID": 291,
+    "volume": 5.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 5
+  },
+  {
+    "typeID": 98834,
+    "name": "GRYLA",
+    "groupID": 1667,
+    "volume": 486000.0,
+    "published": false,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 98835,
+    "name": "LPLUDI",
+    "groupID": 1665,
+    "volume": 118000.0,
+    "published": false,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 98836,
+    "name": "Winter Nexus Nightmare Boss Spawner (DO NOT TRANSLATE)",
+    "groupID": 227,
+    "volume": 0,
+    "published": false,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 98837,
+    "name": "Winter Nexus Phantasm Boss Spawner (DO NOT TRANSLATE)",
+    "groupID": 227,
+    "volume": 0,
+    "published": false,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 98839,
+    "name": "Cryonic Component",
+    "groupID": 1194,
+    "volume": 0.001,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 98840,
+    "name": "True Cryonic Component",
+    "groupID": 1194,
+    "volume": 0.001,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
     "typeID": 98845,
     "name": "Imperial Navy Stasis Webifier",
     "groupID": 65,
@@ -462726,6 +463761,42 @@
     "metaGroupID": 4
   },
   {
+    "typeID": 98869,
+    "name": "Sansha Ship Blueprint Crate",
+    "groupID": 1194,
+    "volume": 1.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 98870,
+    "name": "Yoiul Kattar Mask Crate",
+    "groupID": 1194,
+    "volume": 1.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 98874,
+    "name": "Yoiul Festival Nanocoating Crate",
+    "groupID": 1194,
+    "volume": 1.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 98875,
+    "name": "Yoiul Festival Pattern Crate",
+    "groupID": 1194,
+    "volume": 1.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
     "typeID": 99036,
     "name": "22nd Alliance Tournament: Deteriorated",
     "groupID": 4100,
@@ -462735,11 +463806,83 @@
     "metaGroupID": 1
   },
   {
+    "typeID": 99051,
+    "name": "True Sansha Small Shield Extender Blueprint",
+    "groupID": 118,
+    "volume": 0.01,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 4
+  },
+  {
+    "typeID": 99052,
+    "name": "True Sansha Medium Shield Extender Blueprint",
+    "groupID": 118,
+    "volume": 0.01,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 4
+  },
+  {
+    "typeID": 99053,
+    "name": "True Sansha Large Shield Extender Blueprint",
+    "groupID": 118,
+    "volume": 0.01,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 4
+  },
+  {
+    "typeID": 99054,
+    "name": "True Sansha Overdrive Injector Blueprint",
+    "groupID": 158,
+    "volume": 0.01,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 4
+  },
+  {
+    "typeID": 99055,
+    "name": "True Sansha Tracking Enhancer Blueprint",
+    "groupID": 344,
+    "volume": 0.01,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 4
+  },
+  {
+    "typeID": 99056,
+    "name": "True Sansha 100MN Afterburner Blueprint",
+    "groupID": 126,
+    "volume": 0.01,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 4
+  },
+  {
+    "typeID": 99057,
+    "name": "True Sansha Multispectrum Shield Hardener Blueprint",
+    "groupID": 157,
+    "volume": 0.01,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 4
+  },
+  {
+    "typeID": 99058,
+    "name": "Kattar’s Modified Tracking Disruptor Blueprint",
+    "groupID": 343,
+    "volume": 0.01,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 5
+  },
+  {
     "typeID": 99213,
     "name": "Oracle Navy Issue Frost Thorn SKIN",
     "groupID": 1950,
     "volume": 0.01,
-    "published": false,
+    "published": true,
     "portionSize": 1,
     "metaGroupID": 1
   },
@@ -462748,7 +463891,7 @@
     "name": "Coercer Navy Issue Frost Thorn SKIN",
     "groupID": 1950,
     "volume": 0.01,
-    "published": false,
+    "published": true,
     "portionSize": 1,
     "metaGroupID": 1
   },
@@ -462757,7 +463900,7 @@
     "name": "Naga Navy Issue Frost Thorn SKIN",
     "groupID": 1950,
     "volume": 0.01,
-    "published": false,
+    "published": true,
     "portionSize": 1,
     "metaGroupID": 1
   },
@@ -462766,7 +463909,7 @@
     "name": "Cormorant Navy Issue Frost Thorn SKIN",
     "groupID": 1950,
     "volume": 0.01,
-    "published": false,
+    "published": true,
     "portionSize": 1,
     "metaGroupID": 1
   },
@@ -462775,7 +463918,7 @@
     "name": "Talos Navy Issue Frost Thorn SKIN",
     "groupID": 1950,
     "volume": 0.01,
-    "published": false,
+    "published": true,
     "portionSize": 1,
     "metaGroupID": 1
   },
@@ -462784,7 +463927,7 @@
     "name": "Catalyst Navy Issue Frost Thorn SKIN",
     "groupID": 1950,
     "volume": 0.01,
-    "published": false,
+    "published": true,
     "portionSize": 1,
     "metaGroupID": 1
   },
@@ -462793,7 +463936,7 @@
     "name": "Tornado Fleet Issue Frost Thorn SKIN",
     "groupID": 1950,
     "volume": 0.01,
-    "published": false,
+    "published": true,
     "portionSize": 1,
     "metaGroupID": 1
   },
@@ -462802,7 +463945,223 @@
     "name": "Thrasher Fleet Issue Frost Thorn SKIN",
     "groupID": 1950,
     "volume": 0.01,
-    "published": false,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 99226,
+    "name": "Procurer Frostline HazOps SKIN",
+    "groupID": 1950,
+    "volume": 0.01,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 99227,
+    "name": "Retriever Frostline HazOps SKIN",
+    "groupID": 1950,
+    "volume": 0.01,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 99228,
+    "name": "Covetor Frostline HazOps SKIN",
+    "groupID": 1950,
+    "volume": 0.01,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 99229,
+    "name": "Orca Frostline HazOps SKIN",
+    "groupID": 1950,
+    "volume": 0.01,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 99230,
+    "name": "Rorqual Frostline HazOps SKIN",
+    "groupID": 1950,
+    "volume": 0.01,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 99231,
+    "name": "Perseverance Frostline HazOps SKIN",
+    "groupID": 1950,
+    "volume": 0.01,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 99232,
+    "name": "Endurance Frostline HazOps SKIN",
+    "groupID": 1950,
+    "volume": 0.01,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 99233,
+    "name": "Skiff Frostline HazOps SKIN",
+    "groupID": 1950,
+    "volume": 0.01,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 99234,
+    "name": "Mackinaw Frostline HazOps SKIN",
+    "groupID": 1950,
+    "volume": 0.01,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 99235,
+    "name": "Hulk Frostline HazOps SKIN",
+    "groupID": 1950,
+    "volume": 0.01,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 99236,
+    "name": "Porpoise Frostline HazOps SKIN",
+    "groupID": 1950,
+    "volume": 0.01,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 99237,
+    "name": "Akoman Aurora Universalis SKIN",
+    "groupID": 1950,
+    "volume": 0.01,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 99238,
+    "name": "Oracle Navy Issue Aurora Universalis SKIN",
+    "groupID": 1950,
+    "volume": 0.01,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 99239,
+    "name": "Dragoon Navy Issue Aurora Universalis SKIN",
+    "groupID": 1950,
+    "volume": 0.01,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 99240,
+    "name": "Naga Navy Issue Aurora Universalis SKIN",
+    "groupID": 1950,
+    "volume": 0.01,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 99241,
+    "name": "Corax Navy Issue Aurora Universalis SKIN",
+    "groupID": 1950,
+    "volume": 0.01,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 99242,
+    "name": "Talos Navy Issue Aurora Universalis SKIN",
+    "groupID": 1950,
+    "volume": 0.01,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 99243,
+    "name": "Algos Navy Issue Aurora Universalis SKIN",
+    "groupID": 1950,
+    "volume": 0.01,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 99244,
+    "name": "Tornado Fleet Issue Aurora Universalis SKIN",
+    "groupID": 1950,
+    "volume": 0.01,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 99245,
+    "name": "Talwar Fleet Issue Aurora Universalis SKIN",
+    "groupID": 1950,
+    "volume": 0.01,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 99261,
+    "name": "True Chaos - Limited",
+    "groupID": 4726,
+    "volume": 0.1,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 99262,
+    "name": "True Chaos - Unlimited",
+    "groupID": 4726,
+    "volume": 0.1,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 99263,
+    "name": "Cryo-Convergence - Limited",
+    "groupID": 4726,
+    "volume": 0.1,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 99264,
+    "name": "Cryo-Convergence - Unlimited",
+    "groupID": 4726,
+    "volume": 0.1,
+    "published": true,
     "portionSize": 1,
     "metaGroupID": 1
   },
@@ -462883,6 +464242,294 @@
     "name": "Avalanche Mabebu Exchange SKIN",
     "groupID": 1950,
     "volume": 0.01,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 99295,
+    "name": "DarkCity Interference",
+    "groupID": 4055,
+    "volume": 20.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 99299,
+    "name": "Dark City Infrastructure Hub [DO NOT TRANSLATE]",
+    "groupID": 1975,
+    "volume": 0,
+    "published": false,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 99314,
+    "name": "Dark City Small Structure (DO NOT TRANSLATE)",
+    "groupID": 1975,
+    "volume": 0,
+    "published": false,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 99316,
+    "name": "Dark City Control Tower (DO NOT TRANSLATE)",
+    "groupID": 1975,
+    "volume": 100000000.0,
+    "published": false,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 99327,
+    "name": "LAD Foundry Background",
+    "groupID": 5082,
+    "volume": 0.1,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 99328,
+    "name": "Frozen Chaos Background",
+    "groupID": 5082,
+    "volume": 0.1,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 99398,
+    "name": "Poki SW-600",
+    "groupID": 1452,
+    "volume": 0,
+    "published": false,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 99448,
+    "name": "Revised Exordium Safety Guidelines",
+    "groupID": 1194,
+    "volume": 1.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 99449,
+    "name": "Harbinger Candle",
+    "groupID": 1194,
+    "volume": 1.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 99450,
+    "name": "Burnt-out Wheel Generator",
+    "groupID": 1194,
+    "volume": 1.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 99452,
+    "name": "“Remember the Dalamo” Commemorative Tapestry",
+    "groupID": 1194,
+    "volume": 1.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 99453,
+    "name": "Alliance Tournament XXII Script",
+    "groupID": 1194,
+    "volume": 1.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 99454,
+    "name": "One Star Raider Review",
+    "groupID": 1194,
+    "volume": 1.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 99455,
+    "name": "Gallente ‘First!’ Pendant",
+    "groupID": 1194,
+    "volume": 1.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 99456,
+    "name": "Rorqual Supply Key",
+    "groupID": 1194,
+    "volume": 0.01,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 99457,
+    "name": "Cheevos Snack Bag",
+    "groupID": 1194,
+    "volume": 0.1,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 99458,
+    "name": "CSM 21 Electee Archive Script",
+    "groupID": 1194,
+    "volume": 1.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 99459,
+    "name": "Astrahus Snow Globe",
+    "groupID": 1194,
+    "volume": 1.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 99460,
+    "name": "Rejected Anoikis War Names",
+    "groupID": 1194,
+    "volume": 1.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 99461,
+    "name": "Anoikis UN Meeting Minutes",
+    "groupID": 1194,
+    "volume": 1.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 99463,
+    "name": "Crime Report Number 3V3R00K135",
+    "groupID": 1194,
+    "volume": 1.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 99465,
+    "name": "Span's Spring Trap",
+    "groupID": 1194,
+    "volume": 1.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 99466,
+    "name": "Strontium Resupply Container",
+    "groupID": 1194,
+    "volume": 1.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 99467,
+    "name": "Shattered Model Piece",
+    "groupID": 1194,
+    "volume": 1.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 99468,
+    "name": "Tome of Capital Conjuring",
+    "groupID": 1194,
+    "volume": 1.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 99469,
+    "name": "Low-Sectron Action Figure",
+    "groupID": 1194,
+    "volume": 1.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 99470,
+    "name": "Tome of Little Things",
+    "groupID": 1194,
+    "volume": 0.1,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 99471,
+    "name": "Holoreel: The Podfather",
+    "groupID": 1194,
+    "volume": 1.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 99472,
+    "name": "9-5 Receipt of Work",
+    "groupID": 1194,
+    "volume": 1.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 99473,
+    "name": "Premier’s Escape Capsule",
+    "groupID": 1194,
+    "volume": 1.0,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 99474,
+    "name": "Unclaimed Tea",
+    "groupID": 1194,
+    "volume": 0.1,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 1
+  },
+  {
+    "typeID": 99475,
+    "name": "Melted Cargo Container",
+    "groupID": 1194,
+    "volume": 1.0,
     "published": true,
     "portionSize": 1,
     "metaGroupID": 1
