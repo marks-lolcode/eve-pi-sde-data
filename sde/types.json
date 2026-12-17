@@ -414541,7 +414541,7 @@
   },
   {
     "typeID": 85147,
-    "name": "Brutal Splatter Pattern - Limited",
+    "name": "Brutal Splatter - Limited",
     "groupID": 4726,
     "volume": 0.1,
     "published": true,
@@ -414550,7 +414550,7 @@
   },
   {
     "typeID": 85148,
-    "name": "Annointed Dead Pattern - Limited",
+    "name": "Anointed Dead - Limited",
     "groupID": 4726,
     "volume": 0.1,
     "published": true,
@@ -414559,7 +414559,7 @@
   },
   {
     "typeID": 85149,
-    "name": "Annointed Dead Pattern - Unlimited",
+    "name": "Anointed Dead - Unlimited",
     "groupID": 4726,
     "volume": 0.1,
     "published": true,
@@ -464533,6 +464533,51 @@
     "published": true,
     "portionSize": 1,
     "metaGroupID": 1
+  },
+  {
+    "typeID": 99549,
+    "name": "Arkombine Industrial Sabotage Crate",
+    "groupID": 1194,
+    "volume": 5.0,
+    "published": false,
+    "portionSize": 1,
+    "metaGroupID": 19
+  },
+  {
+    "typeID": 99634,
+    "name": "Squall Arkombine Arisen SKIN",
+    "groupID": 1950,
+    "volume": 0.01,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 17
+  },
+  {
+    "typeID": 99635,
+    "name": "Torrent Arkombine Arisen SKIN",
+    "groupID": 1950,
+    "volume": 0.01,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 17
+  },
+  {
+    "typeID": 99636,
+    "name": "Deluge Arkombine Arisen SKIN",
+    "groupID": 1950,
+    "volume": 0.01,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 17
+  },
+  {
+    "typeID": 99637,
+    "name": "Avalanche Arkombine Arisen SKIN",
+    "groupID": 1950,
+    "volume": 0.01,
+    "published": true,
+    "portionSize": 1,
+    "metaGroupID": 17
   },
   {
     "typeID": 350916,
